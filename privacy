@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Chiggy Wiggy Dooz</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1a1f36; background: #f8fafc; }
+    .card { background: #ffffff; padding: 32px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+    h1 { color: #0a2540; margin-top: 0; }
+    h2 { color: #0f3a60; margin-top: 28px; }
+    a { color: #0077cc; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy for Chiggy Wiggy Dooz</h1>
+    <p><strong>Effective Date:</strong> December 25, 2026</p>
+    <p>This Privacy Policy explains how <strong>[fingertapper]</strong> handles information in the mobile game <strong>Chiggy Wiggy Dooz</strong>.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We do not require account registration and do not directly collect personal information such as your name, home address, or phone number. Game progress (such as high scores, unlocked skins, and audio, vibration, or color-blind settings) is stored locally on your device.</p>
+
+    <h2>2. Third-Party Services &amp; Advertising</h2>
+    <p>Chiggy Wiggy Dooz uses third-party SDKs that may automatically collect device identifiers (such as the Google Advertising ID), crash logs, and diagnostics in accordance with their own privacy policies:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — used to serve optional rewarded and interstitial ads (<a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob Data Usage</a>).</li>
+      <li><strong>Google Play Services &amp; Google Play In-App Review</strong> (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
+    </ul>
+
+    <h2>3. Children's Privacy</h2>
+    <p>Chiggy Wiggy Dooz is intended for a general audience and does not knowingly collect personal information from children under 13 (or the applicable age of consent in your country).</p>
+
+    <h2>4. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at: <strong>[fingertappapps@gmail.com]</strong>.</p>
+  </div>
+</body>
+</html>
