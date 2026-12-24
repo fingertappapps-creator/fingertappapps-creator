@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiggy Wiggy Dooz</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #070b1a; color: #e6f4ff; text-align: center; padding: 24px; }
+    .box { max-width: 520px; padding: 36px; border-radius: 16px; background: #0d1630; border: 1px solid #28c8ff; box-shadow: 0 0 32px rgba(40, 200, 255, 0.22); }
+    h1 { margin: 0 0 12px; color: #5ce6ff; letter-spacing: 1px; }
+    p { color: #b9d4ee; line-height: 1.6; }
+    a { display: inline-block; margin-top: 18px; padding: 10px 22px; border-radius: 8px; background: #14a8e8; color: #fff; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Chiggy Wiggy Dooz</h1>
+    <p>Official developer page for <strong>[fingertapper]</strong>.</p>
+    <p>Support: [fingertappapps@gmail.com]</p>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+</body>
+</html>
